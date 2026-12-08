@@ -334,7 +334,6 @@ def run():
                             f"Every size was refused with a limit error:\n{err.message}\n\n"
                             "You probably already use your free A1 quota on another instance.",
                         )
-                        set_github_output("done", "true")
                         return
                     continue
                 raise
